@@ -1,0 +1,29 @@
+{
+	"log": {
+		"loglevel": "warning"
+	},
+	"inbounds": [{
+		"listen": null,
+		"port": 8080,
+		"protocol": "vless",
+		"settings": {
+			"decryption": "none",
+			"clients": [{
+				"email": "idx-xhttp",
+				"flow": "",
+				"id": "c49dcfa5-a1e7-41da-966e-e86c39d71c69"
+			}]
+		},
+		"streamSettings": {
+			"network": "xhttp",
+			"xhttpSettings": {
+				"host": "",
+				"mode": "auto",
+				"path": "/"
+			}
+		}
+	}],
+	"outbounds": [{
+		"protocol": "freedom"
+	}]
+}
